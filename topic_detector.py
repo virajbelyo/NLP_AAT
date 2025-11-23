@@ -182,7 +182,7 @@ def main():
     print("-" * 60)
     print(f"{'� DETECTED TOPIC':^60}")
     print("-" * 60)
-    print(f" 🏷️  Subject Name   : {subject}")
+    print(f" 🏷️  Topic Name   : {subject}")
     print("="*60 + "\n")
 
     

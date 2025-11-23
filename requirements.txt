@@ -1,0 +1,7 @@
+pdfplumber
+python-docx
+python-pptx
+beautifulsoup4
+pandas
+scikit-learn
+numpy
